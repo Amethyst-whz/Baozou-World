@@ -1,25 +1,37 @@
+# Baozou World
 
-Installation information
-=======
+Minecraft Java 版 1.21.1、NeoForge。模组 ID 是 `baozou_world`。当前版本包含投胎机和有自然地形的中原小镇维度。
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## 在 PCL 中试玩
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+1. 使用 Java 21 构建 `gradlew.bat build`，将 `build/libs/baozou_world-0.8.1.jar` 放进 NeoForge 1.21.1 实例的 `mods` 目录，移出旧版 JAR。
+2. 从创造模式的「暴走世界」分类拿投胎机，分类图标就是投胎机。摆放后空手右键。
+3. 选择出生地、角色称谓、身份、容貌和一项天赋。身份决定容貌选项。四项基础属性各为 10，另外有 40 点可分配。付费天赋额外提高一项 10 点。
+4. 投胎机接受原版金锭。身份和同一身份下的容貌升级只补差价，已解锁的天赋可以切换。升级时会发放红色收纳袋。悬停可看内容，手持右键会领取银两和物品。之前已领取的奖励不会重发。
+5. 按 E 打开物品栏，侧栏显示臂力、身法、根骨和悟性。点「详情」查看基础值和维度内换算。空间不足时使用「江湖属性」按钮。用 `/baozou stats` 查看年龄、银两、福缘、善恶和容貌。维度内启用换算后的原版攻击、生命与移速加成。武学、内力消耗和剧情判定有待接入。
+6. 首次进入新世界时选址生成村子。旧测试存档的投胎机、角色档案和维度均可继续使用，已生成的区块保留。新存档适合测试完整自然地形。
+7. 投胎优先落在中原小镇投胎机正前方。回主世界优先落在本次出发使用的投胎机正前方。前方受阻时检查相邻格。旧存档中已在中原的角色首次回去时可能还未记录机器位置，此时在主世界公共出生点附近找落脚点。
+8. 从中原的投胎机沿路向北，到井边转向东，沿东街可到练武场。院内有切磋空地、标靶和锻造棚。旧存档首次从投胎机进入中原或在中原登录时尝试补建东侧；施工范围内遇到不属于常见天然地形的方块时会跳过，不会重铺原村。
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+## 饰品联动
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+安装 NeoForge 1.21.1 版 Accessories 及其 oωo 前置后，钻戒可放进原有的戒指槽，翡翠手镯可放进原有的腕部槽。测试加成分别为臂力 +2 与根骨 +2，卸下即消失。可选安装 Integrated UI，将可操作的饰品槽放到生存物品栏左侧。语言为简体中文时常用饰品槽和操作提示会显示中文。
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+只安装 Baozou World 时，两件物品仍可取得和保存。不会增加新的原版护甲槽或调整已有槽位。
+
+## 基础装备
+
+首批可合成装备覆盖武器、头饰、衣服、鞋子、护腕、饰品和戒指。护腕、饰品和戒指沿用 Accessories 的腕部、护符和戒指槽。背包内容变化后会解锁基础装备配方，也可在「暴走世界」创造栏直接取得。物品图标暂用原版像素图。
+
+在中原维度，涉及玩家的直接近战通过原版判定后，再比较攻击方的命中和防守方的闪避。两项评分均从身法起算，再加装备词条。闪避高出每 1 点提供 1% 未命中率，上限 25%。评分相等时沿用原版命中结果。
+
+装备部位与词条的考据来源：
+
+- [《暴走英雄坛 全面装备体系攻略》](https://www.taptap.cn/moment/723698444505451044)
+- [《〖神机堂出品〗装备大全》](https://www.taptap.cn/moment/15201516210097113)
+
+## 开发验证
+
+- `gradlew.bat runClient` 启动开发客户端。
+- `gradlew.bat runGameTestServer` 验证自然地形、固定落点、旧投胎机 ID、虚空恢复、投胎结算、标准属性和红色收纳袋。
+- `gradlew.bat runGameTestServer -PwithAccessories` 另外验证实际饰品槽和穿脱加成。

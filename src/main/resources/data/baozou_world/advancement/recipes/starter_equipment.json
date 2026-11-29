@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "inventory_changed": {
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "baozou_world:practice_sword",
+      "baozou_world:short_saber",
+      "baozou_world:ash_staff",
+      "baozou_world:practice_wraps",
+      "baozou_world:rope_whip",
+      "baozou_world:cloth_hood",
+      "baozou_world:cloth_robe",
+      "baozou_world:cloth_boots",
+      "baozou_world:copper_bracer",
+      "baozou_world:cloth_talisman",
+      "baozou_world:brass_ring"
+    ]
+  }
+}
