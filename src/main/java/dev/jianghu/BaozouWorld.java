@@ -4,6 +4,8 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -23,6 +25,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 import java.util.function.Supplier;
+import java.util.List;
 
 @Mod(BaozouWorld.ID)
 public final class BaozouWorld {
@@ -30,6 +33,7 @@ public final class BaozouWorld {
 
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
+    private static final DeferredRegister<EntityType<?>> ENTITY_TYPES = DeferredRegister.create(Registries.ENTITY_TYPE, ID);
     private static final DeferredRegister<CreativeModeTab> CREATIVE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
     private static final DeferredRegister<MenuType<?>> MENUS = DeferredRegister.create(Registries.MENU, ID);
@@ -53,6 +57,10 @@ public final class BaozouWorld {
     static final Supplier<AttachmentType<JianghuProgress>> JIANGHU_PROGRESS = ATTACHMENTS.register("character_progress",
             () -> AttachmentType.builder(() -> JianghuProgress.EMPTY).serialize(JianghuProgress.CODEC).copyOnDeath().build());
 
+    static final Supplier<EntityType<ConcealedWeaponProjectile>> CONCEALED_PROJECTILE = ENTITY_TYPES.register("concealed_projectile",
+            () -> EntityType.Builder.<ConcealedWeaponProjectile>of(ConcealedWeaponProjectile::new, MobCategory.MISC)
+                    .sized(0.25F, 0.25F).clientTrackingRange(4).updateInterval(2).build(ID + ":concealed_projectile"));
+
     static final Supplier<Item> SANDALWOOD_FAN = ITEMS.register("sandalwood_fan",
             () -> JianghuEquipment.weapon("sandalwood_fan", Tiers.WOOD, 3, -2.1F, 4));
     static final Supplier<Item> FUR_COAT = ITEMS.register("fur_coat",
@@ -68,11 +76,11 @@ public final class BaozouWorld {
     static final Supplier<Item> SHORT_SABER = ITEMS.register("short_saber",
             () -> JianghuEquipment.weapon("short_saber", Tiers.IRON, 4, -2.7F, 1));
     static final Supplier<Item> ASH_STAFF = ITEMS.register("ash_staff",
-            () -> JianghuEquipment.weapon("ash_staff", Tiers.WOOD, 4, -2.6F, 3));
+            () -> JianghuEquipment.staff("ash_staff", Tiers.WOOD, 3));
     static final Supplier<Item> PRACTICE_WRAPS = ITEMS.register("practice_wraps",
             () -> JianghuEquipment.weapon("practice_wraps", Tiers.WOOD, 1, -1.6F, 5));
     static final Supplier<Item> ROPE_WHIP = ITEMS.register("rope_whip",
-            () -> JianghuEquipment.weapon("rope_whip", Tiers.WOOD, 2, -2.2F, 2));
+            () -> JianghuEquipment.whip("rope_whip", Tiers.WOOD, 2));
     static final Supplier<Item> CLOTH_HOOD = ITEMS.register("cloth_hood",
             () -> JianghuEquipment.leatherArmor("cloth_hood", ArmorItem.Type.HELMET, false, JianghuAttributes.INSIGHT, 1));
     static final Supplier<Item> CLOTH_ROBE = ITEMS.register("cloth_robe",
@@ -82,6 +90,7 @@ public final class BaozouWorld {
     static final Supplier<Item> COPPER_BRACER = ITEMS.register("copper_bracer", () -> new Item(new Item.Properties().stacksTo(1)));
     static final Supplier<Item> CLOTH_TALISMAN = ITEMS.register("cloth_talisman", () -> new Item(new Item.Properties().stacksTo(1)));
     static final Supplier<Item> BRASS_RING = ITEMS.register("brass_ring", () -> new Item(new Item.Properties().stacksTo(1)));
+    static final List<BasicEquipmentCatalog.Entry> BASIC_EQUIPMENT = BasicEquipmentCatalog.register(ITEMS);
 
     static final Supplier<CreativeModeTab> CREATIVE_TAB = CREATIVE_TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.baozou_world.main"))
@@ -95,12 +104,13 @@ public final class BaozouWorld {
         ITEMS.addAlias(oldTerminal, id("arrival_terminal"));
         BLOCKS.register(bus);
         ITEMS.register(bus);
+        ENTITY_TYPES.register(bus);
         CREATIVE_TABS.register(bus);
         MENUS.register(bus);
         JianghuAttributes.register(bus);
         ATTACHMENTS.register(bus);
         bus.addListener(ArrivalPayload::register);
-        bus.addListener(this::registerAccessories);
+        bus.addListener(this::registerCurios);
         bus.addListener(this::fillCreativeTab);
         NeoForge.EVENT_BUS.addListener(ArrivalTerminal::rescueFallingPlayer);
         NeoForge.EVENT_BUS.addListener(StarterVillage::onLogin);
@@ -110,9 +120,9 @@ public final class BaozouWorld {
         NeoForge.EVENT_BUS.addListener(JianghuStats::registerCommand);
     }
 
-    private void registerAccessories(FMLCommonSetupEvent event) {
-        if (ModList.get().isLoaded("accessories")) {
-            event.enqueueWork(AccessoriesIntegration::register);
+    private void registerCurios(FMLCommonSetupEvent event) {
+        if (ModList.get().isLoaded("curios")) {
+            event.enqueueWork(CuriosIntegration::register);
         }
     }
 

@@ -34,6 +34,7 @@ final class StarterVillage extends SavedData {
 
     private boolean built;
     private boolean trainingGroundBuilt;
+    private boolean martialArenaBuilt;
     private int centerX = ORIGINAL_CENTER_X;
     private int centerZ;
     private int groundY = ORIGINAL_GROUND_Y;
@@ -78,6 +79,11 @@ final class StarterVillage extends SavedData {
             village.trainingGroundBuilt = true;
             village.setDirty();
         }
+        if (village.trainingGroundBuilt && !village.martialArenaBuilt
+                && MartialArena.build(level, village.pos(TRAINING_EAST + 1, 0, 2))) {
+            village.martialArenaBuilt = true;
+            village.setDirty();
+        }
         return village;
     }
 
@@ -85,6 +91,7 @@ final class StarterVillage extends SavedData {
         StarterVillage village = new StarterVillage();
         village.built = tag.getBoolean("built");
         village.trainingGroundBuilt = tag.getBoolean("trainingGroundBuilt");
+        village.martialArenaBuilt = tag.getBoolean("martialArenaBuilt");
         if (tag.contains("groundY")) {
             village.centerX = tag.getInt("centerX");
             village.centerZ = tag.getInt("centerZ");
@@ -97,6 +104,7 @@ final class StarterVillage extends SavedData {
     public CompoundTag save(CompoundTag tag, HolderLookup.Provider registries) {
         tag.putBoolean("built", built);
         tag.putBoolean("trainingGroundBuilt", trainingGroundBuilt);
+        tag.putBoolean("martialArenaBuilt", martialArenaBuilt);
         tag.putInt("centerX", centerX);
         tag.putInt("centerZ", centerZ);
         tag.putInt("groundY", groundY);
@@ -279,7 +287,7 @@ final class StarterVillage extends SavedData {
         return x == TRAINING_WEST - 1 ? 2 : 1;
     }
 
-    private static boolean isNaturalGround(BlockState state) {
+    static boolean isNaturalGround(BlockState state) {
         return state.isAir() || state.is(BlockTags.DIRT) || state.is(BlockTags.BASE_STONE_OVERWORLD)
                 || state.is(BlockTags.LOGS) || state.is(BlockTags.LEAVES) || state.is(BlockTags.FLOWERS)
                 || state.is(BlockTags.SAND) || state.is(Blocks.GRAVEL) || state.is(Blocks.WATER)

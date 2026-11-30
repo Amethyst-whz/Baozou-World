@@ -1,6 +1,27 @@
 {
   "replace": false,
   "values": [
-    "baozou_world:cloth_hood"
+    "#baozou_world:catalog/headwear",
+    "baozou_world:cloth_hood",
+    "baozou_world:carved_hairpin",
+    "baozou_world:round_spectacles",
+    "baozou_world:straw_hat",
+    "baozou_world:floral_circlet",
+    "baozou_world:black_eye_wrap",
+    "baozou_world:hide_cap",
+    "baozou_world:wool_scarf",
+    "baozou_world:greenstone_pin",
+    "baozou_world:filigree_hairpin",
+    "baozou_world:deck_hat",
+    "baozou_world:folded_taoist_cap",
+    "baozou_world:black_cloth_cap",
+    "baozou_world:square_headcloth",
+    "baozou_world:gilt_lacquer_pin",
+    "baozou_world:iron_visor",
+    "baozou_world:serpent_mask",
+    "baozou_world:tied_headcloth",
+    "baozou_world:court_hat",
+    "baozou_world:little_flower_crown",
+    "baozou_world:gold_thread_veil"
   ]
 }

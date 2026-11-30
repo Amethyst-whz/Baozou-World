@@ -1,6 +1,21 @@
 {
   "replace": false,
   "values": [
-    "baozou_world:cloth_boots"
+    "#baozou_world:catalog/footwear",
+    "baozou_world:cloth_boots",
+    "baozou_world:straw_sandals",
+    "baozou_world:cloth_shoes",
+    "baozou_world:embroidered_shoes",
+    "baozou_world:wooden_clogs",
+    "baozou_world:peach_leaf_slippers",
+    "baozou_world:hide_boots",
+    "baozou_world:taoist_shoes",
+    "baozou_world:snow_boots",
+    "baozou_world:runner_boots",
+    "baozou_world:flat_sole_shoes",
+    "baozou_world:venom_guard_boots",
+    "baozou_world:red_lacquer_boots",
+    "baozou_world:wind_step_boots",
+    "baozou_world:official_boots"
   ]
 }

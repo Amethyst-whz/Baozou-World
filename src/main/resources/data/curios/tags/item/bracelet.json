@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "#baozou_world:catalog/wrists",
+    "baozou_world:jade_bracelet",
+    "baozou_world:copper_bracer",
+    "baozou_world:coarse_cloth_bracer",
+    "baozou_world:leather_gloves",
+    "baozou_world:shagreen_bracer",
+    "baozou_world:gilt_thread_bracer",
+    "baozou_world:wood_bead_bracelet",
+    "baozou_world:white_jade_bracelet",
+    "baozou_world:bronze_handguard",
+    "baozou_world:concealed_bracer",
+    "baozou_world:black_iron_bracer",
+    "baozou_world:scarlet_handguard",
+    "baozou_world:serpent_scale_bracer",
+    "baozou_world:forged_bracer"
+  ]
+}

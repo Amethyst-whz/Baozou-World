@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "#baozou_world:catalog/concealed",
+    "baozou_world:glass_marble",
+    "baozou_world:river_pebble",
+    "baozou_world:silver_throwing_blade",
+    "baozou_world:throwing_knife",
+    "baozou_world:embroidery_needle",
+    "baozou_world:coin_dart",
+    "baozou_world:reed_dart",
+    "baozou_world:weighted_die",
+    "baozou_world:triangular_dart",
+    "baozou_world:brass_spike",
+    "baozou_world:feather_dart",
+    "baozou_world:dark_iron_needle",
+    "baozou_world:petal_dart",
+    "baozou_world:star_dart",
+    "baozou_world:meteor_needle",
+    "baozou_world:tide_needle",
+    "baozou_world:prism_shard",
+    "baozou_world:steel_pellet",
+    "baozou_world:frost_bead"
+  ]
+}

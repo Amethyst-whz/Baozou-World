@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#baozou_world:catalog/rings",
+    "baozou_world:diamond_ring",
+    "baozou_world:brass_ring",
+    "baozou_world:woven_grass_ring",
+    "baozou_world:bronze_ring",
+    "baozou_world:gold_ring",
+    "baozou_world:greenstone_thumb_ring",
+    "baozou_world:filigree_ring",
+    "baozou_world:ice_crystal_ring",
+    "baozou_world:blacksteel_ring",
+    "baozou_world:inlaid_ring"
+  ]
+}

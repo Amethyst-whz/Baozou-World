@@ -11,16 +11,17 @@ java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories {
     maven {
-        url = 'https://api.modrinth.com/maven'
-        content { includeGroup 'maven.modrinth' }
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
     }
 }
 
+def localCuriosJar = providers.gradleProperty('curiosJar').orNull
+def curiosDependency = 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1'
 dependencies {
-    compileOnly 'maven.modrinth:jtmvUHXj:dy9BbDEy'
-    if (providers.gradleProperty('withAccessories').isPresent()) {
-        runtimeOnly 'maven.modrinth:jtmvUHXj:dy9BbDEy'
-        runtimeOnly 'maven.modrinth:ccKDOlHs:wbdHEItB'
+    compileOnly(localCuriosJar ? files(localCuriosJar) : "${curiosDependency}:api")
+    if (providers.gradleProperty('withCurios').isPresent()) {
+        runtimeOnly(localCuriosJar ? files(localCuriosJar) : curiosDependency)
     }
 }
 
@@ -72,6 +73,56 @@ def metadata = tasks.register('generateModMetadata', ProcessResources) {
 
 sourceSets.main.resources.srcDir(metadata)
 neoForge.ideSyncTask(metadata)
+
+def additionalEquipmentFile = layout.projectDirectory.file('src/main/resources/dev/jianghu/additional_equipment.tsv')
+def equipmentTextures = layout.projectDirectory.dir("src/main/resources/assets/${mod_id}/textures/item")
+def equipmentModels = layout.projectDirectory.dir("src/main/resources/assets/${mod_id}/models/item")
+def equipmentResources = layout.buildDirectory.dir('generated/equipmentResources')
+def generateEquipmentResources = tasks.register('generateEquipmentResources') {
+    inputs.file(additionalEquipmentFile)
+    inputs.files(equipmentTextures.asFileTree.matching { include 'equipment_*.png' })
+    inputs.files(equipmentModels.asFileTree.matching { include 'equipment_*.json' })
+    outputs.dir(equipmentResources)
+
+    doLast {
+        def output = equipmentResources.get().asFile
+        def placeholders = [FIST: 'practice_wraps', SABER: 'short_saber', WHIP: 'rope_whip', STAFF: 'ash_staff',
+                            SWORD: 'practice_sword', CONCEALED: 'throwing_knife', COAT: 'cloth_robe',
+                            HEAD: 'cloth_hood', FOOT: 'cloth_boots', CHARM: 'cloth_talisman',
+                            RING: 'brass_ring', WRIST: 'copper_bracer']
+        def tags = [FIST: 'swords', SABER: 'swords', WHIP: 'swords', STAFF: 'swords', SWORD: 'swords',
+                    CONCEALED: 'concealed', COAT: 'coats', HEAD: 'headwear', FOOT: 'footwear',
+                    CHARM: 'charms', RING: 'rings', WRIST: 'wrists']
+        def writeJson = { String path, Map value ->
+            def destination = new File(output, path)
+            destination.parentFile.mkdirs()
+            destination.setText(groovy.json.JsonOutput.toJson(value) + '\n', 'UTF-8')
+        }
+        project.delete(output)
+        def membership = [:].withDefault { [] }
+        additionalEquipmentFile.asFile.readLines('UTF-8').findAll { it && !it.startsWith('#') }.each { line ->
+            def (sourceId, kind, grade) = line.split('\t')
+            def item = "equipment_${sourceId}"
+            def placeholder = placeholders[kind]
+            if (!(sourceId ==~ /[0-9]+/) || !placeholder || !(grade in ['1', '2', '3'])) {
+                throw new GradleException("Invalid additional equipment entry: ${line}")
+            }
+            if (!equipmentModels.file("${item}.json").asFile.isFile()) {
+                def model = [parent: "${mod_id}:item/${placeholder}"]
+                if (equipmentTextures.file("${item}.png").asFile.isFile()) {
+                    model.textures = [layer0: "${mod_id}:item/${item}"]
+                }
+                writeJson("assets/${mod_id}/models/item/${item}.json", model)
+            }
+            membership[tags[kind]].add("${mod_id}:${item}")
+        }
+        membership.each { tag, values ->
+            writeJson("data/${mod_id}/tags/item/catalog/${tag}.json", [replace: false, values: values])
+        }
+    }
+}
+sourceSets.main.resources.srcDir(generateEquipmentResources)
+
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }

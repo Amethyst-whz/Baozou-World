@@ -1,7 +1,28 @@
 {
   "replace": false,
   "values": [
+    "#baozou_world:catalog/coats",
     "baozou_world:cloth_robe",
-    "baozou_world:fur_coat"
+    "baozou_world:fur_coat",
+    "baozou_world:rose_bib",
+    "baozou_world:night_cloak",
+    "baozou_world:homespun_tunic",
+    "baozou_world:rain_cape",
+    "baozou_world:quilted_silk_vest",
+    "baozou_world:hide_armor",
+    "baozou_world:water_pattern_tunic",
+    "baozou_world:gauze_skirt",
+    "baozou_world:chainmail_vest",
+    "baozou_world:captain_dress_coat",
+    "baozou_world:swallow_robe",
+    "baozou_world:bronze_cuirass",
+    "baozou_world:gilded_mail",
+    "baozou_world:winter_plum_tunic",
+    "baozou_world:brocade_cassock",
+    "baozou_world:shell_silk_coat",
+    "baozou_world:crane_feather_robe",
+    "baozou_world:mist_robe",
+    "baozou_world:blacksteel_cuirass",
+    "baozou_world:violet_cloud_coat"
   ]
 }

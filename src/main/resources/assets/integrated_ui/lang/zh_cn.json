@@ -1,9 +1,9 @@
 {
-  "integrated_ui.gui.accessories": "饰品",
-  "integrated_ui.gui.open_accessories": "打开完整饰品栏",
+  "integrated_ui.gui.curios": "饰品",
+  "integrated_ui.gui.open_curios": "打开完整饰品栏",
   "integrated_ui.gui.show_unused_slots": "显示未使用的槽位",
   "integrated_ui.gui.hide_unused_slots": "隐藏未使用的槽位",
   "integrated_ui.configuration.equipmentPanelOpen": "展开装备侧栏",
   "integrated_ui.configuration.equipmentSlots": "显示饰品槽位",
-  "integrated_ui.configuration.accessories": "Accessories 饰品联动"
+  "integrated_ui.configuration.curios": "Curios 饰品联动"
 }

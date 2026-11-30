@@ -15,10 +15,27 @@ import net.minecraft.world.item.component.ItemAttributeModifiers;
 final class JianghuEquipment {
     private JianghuEquipment() {}
 
+    static Item staff(String name, Tier tier, int accuracy) {
+        return extendedReachWeapon(name, tier, 4, -2.6F, accuracy);
+    }
+
+    static Item whip(String name, Tier tier, int accuracy) {
+        return extendedReachWeapon(name, tier, 2, -2.7F, accuracy);
+    }
+
+    private static Item extendedReachWeapon(String name, Tier tier, float damage, float speed, int accuracy) {
+        var modifiers = weaponModifiers(name, tier, damage, speed, accuracy)
+                .withModifierAdded(Attributes.ENTITY_INTERACTION_RANGE, modifier(name, "reach", 1), EquipmentSlotGroup.MAINHAND);
+        return new MeleeWeaponItem(tier, new Item.Properties().attributes(modifiers));
+    }
+
     static Item weapon(String name, Tier tier, float damage, float speed, int accuracy) {
-        ItemAttributeModifiers modifiers = SwordItem.createAttributes(tier, damage, speed)
+        return new MeleeWeaponItem(tier, new Item.Properties().attributes(weaponModifiers(name, tier, damage, speed, accuracy)));
+    }
+
+    private static ItemAttributeModifiers weaponModifiers(String name, Tier tier, float damage, float speed, int accuracy) {
+        return SwordItem.createAttributes(tier, damage, speed)
                 .withModifierAdded(JianghuAttributes.ACCURACY, modifier(name, "accuracy", accuracy), EquipmentSlotGroup.MAINHAND);
-        return new SwordItem(tier, new Item.Properties().attributes(modifiers));
     }
 
     static Item leatherArmor(String name, ArmorItem.Type type, boolean grantsDodge,

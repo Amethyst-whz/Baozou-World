@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "#baozou_world:catalog/charms",
+    "baozou_world:cloth_talisman",
+    "baozou_world:bronze_necklace",
+    "baozou_world:paper_amulet",
+    "baozou_world:gold_necklace",
+    "baozou_world:bone_pendant",
+    "baozou_world:wooden_prayer_beads",
+    "baozou_world:temple_jade_pendant",
+    "baozou_world:river_jade_pendant",
+    "baozou_world:longevity_pendant",
+    "baozou_world:blackstone_lock",
+    "baozou_world:sandalwood_beads",
+    "baozou_world:bone_jade_chain",
+    "baozou_world:obsidian_necklace"
+  ]
+}
