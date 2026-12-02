@@ -1,0 +1,30 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_player_home",
+  "source_world": "PCL test / map",
+  "origin": [
+    56,
+    -60,
+    32
+  ],
+  "size": [
+    13,
+    8,
+    13
+  ],
+  "front": "south",
+  "road_anchor_local": [
+    7,
+    0,
+    14
+  ],
+  "entrance_anchor_local": [
+    7,
+    1,
+    11
+  ],
+  "block_count": 355,
+  "air_count": 997,
+  "block_entity_count": 9,
+  "entity_items": [],
+  "sha256": "695bf6f585388c2a4cbf997fe33df88bbf6ba94ba7d86330d71ef280fe543eac"
+}

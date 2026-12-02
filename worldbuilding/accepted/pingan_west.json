@@ -1,0 +1,28 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_west",
+  "source_world": "PCL test/map",
+  "origin": [
+    125,
+    -63,
+    0
+  ],
+  "size": [
+    121,
+    14,
+    112
+  ],
+  "air_policy": "sparse; place on a clear site",
+  "source_owner_binding": "original entity UUIDs and player owner IDs omitted for portable placement",
+  "blocks": 50094,
+  "block_entities": 26,
+  "entities": {
+    "minecraft:chicken": 6,
+    "minecraft:cow": 1,
+    "minecraft:text_display": 5,
+    "minecraft:armor_stand": 3,
+    "minecraft:item_frame": 2,
+    "minecraft:wolf": 1,
+    "minecraft:sheep": 1
+  },
+  "sha256": "085ec0c9d2758c9223437efaf4532729c1eea40d7c64c9919848da91653540d1"
+}

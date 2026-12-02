@@ -1,0 +1,11 @@
+{
+  "structure": "jianghu_builds:furniture/pingan_west_well",
+  "source_world": "PCL test/map",
+  "origin": [171, -61, 45],
+  "size_x_y_z": [4, 4, 3],
+  "ground_y_local": 0,
+  "placed_blocks": 22,
+  "water_shaft_local": [1, 0, 1],
+  "cauldron_local": [3, 1, 1],
+  "sha256": "11c19fa06f8e07eb8816cdd041241a3f3de7a03185b8efe11483e2a26fdf6e5d"
+}

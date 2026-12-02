@@ -1,0 +1,58 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_tailor",
+  "size_x_y_z": [
+    20,
+    9,
+    15
+  ],
+  "placed_blocks": 626,
+  "distinct_states": 28,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      10,
+      1,
+      12
+    ],
+    "road": [
+      10,
+      0,
+      16
+    ],
+    "cutting_table": [
+      11,
+      1,
+      8
+    ],
+    "garments": [
+      13,
+      1,
+      4
+    ],
+    "cloth_sign": [
+      18,
+      3,
+      12
+    ]
+  },
+  "source_maps": {
+    "exterior": 1003,
+    "interior": 1006,
+    "door_xy": [
+      360,
+      440
+    ],
+    "return_xy": [
+      360,
+      920
+    ]
+  },
+  "sha256": {
+    "pingan_tailor-datapack.zip": "24a54853d46cabcfb2df25f4e00a8fe3149d4983a5b89f6934c0cc5f86aff571",
+    "pingan_tailor.nbt": "39df5492554a555725c8fc31036ae1056d25921568f2a19de541c369b0254515"
+  },
+  "entities": 6
+}

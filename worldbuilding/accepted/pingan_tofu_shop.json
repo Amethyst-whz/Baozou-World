@@ -1,0 +1,33 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_tofu_shop",
+  "source_world": "PCL test/map",
+  "origin": [
+    80,
+    -60,
+    0
+  ],
+  "size": [
+    19,
+    9,
+    15
+  ],
+  "front": "south",
+  "road_anchor_local": [
+    12,
+    0,
+    15
+  ],
+  "entrance_anchor_local": [
+    12,
+    1,
+    11
+  ],
+  "block_count": 463,
+  "block_entity_count": 2,
+  "entities": {
+    "minecraft:item_frame": 4,
+    "minecraft:text_display": 4
+  },
+  "mill_position_state": "minecraft:polished_andesite",
+  "sha256": "b49812ee2d98fde7e690c21c11516f2a755cef3aff706fd7376c87b7a5a9b392"
+}

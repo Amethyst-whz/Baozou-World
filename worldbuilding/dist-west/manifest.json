@@ -1,0 +1,48 @@
+{
+  "size": [
+    96,
+    12,
+    112
+  ],
+  "origin": [
+    128,
+    -63,
+    0
+  ],
+  "tiles": 12,
+  "entities": 14,
+  "sources": {
+    "pingan_tailor": {
+      "origin": [
+        26,
+        3,
+        16
+      ],
+      "sha256": "38e5c58a18aaa7b28ef2a02b8becd0f5820ec62be617fd98fef160740a4b9c86"
+    },
+    "pingan_tofu_shop": {
+      "origin": [
+        57,
+        3,
+        11
+      ],
+      "sha256": "b49812ee2d98fde7e690c21c11516f2a755cef3aff706fd7376c87b7a5a9b392"
+    },
+    "pingan_player_home": {
+      "origin": [
+        45,
+        3,
+        64
+      ],
+      "sha256": "695bf6f585388c2a4cbf997fe33df88bbf6ba94ba7d86330d71ef280fe543eac"
+    },
+    "pingan_granny_home": {
+      "origin": [
+        13,
+        3,
+        69
+      ],
+      "sha256": "4d8b77a07d19ca6efd98a5a6de7d8b828df079e8cf5330ebeb04660e8274df92"
+    }
+  }
+}

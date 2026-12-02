@@ -43,6 +43,9 @@ public final class BaozouWorld {
     public static final Supplier<ArrivalTerminal> TERMINAL = BLOCKS.register("arrival_terminal",
             () -> new ArrivalTerminal(BlockBehaviour.Properties.of().strength(2.0F).noOcclusion()));
     private static final Supplier<?> TERMINAL_ITEM = ITEMS.registerSimpleBlockItem("arrival_terminal", TERMINAL);
+    static final Supplier<StoneMillBlock> STONE_MILL = BLOCKS.register("stone_mill",
+            () -> new StoneMillBlock(BlockBehaviour.Properties.of().strength(2.0F, 6.0F).noOcclusion()));
+    private static final Supplier<?> STONE_MILL_ITEM = ITEMS.registerSimpleBlockItem("stone_mill", STONE_MILL);
     public static final Supplier<MenuType<ArrivalMenu>> ARRIVAL_MENU =
             MENUS.register("arrival_terminal", () -> IMenuTypeExtension.create(ArrivalMenu::new));
     public static final Supplier<AttachmentType<ArrivalProfile>> PROFILE = ATTACHMENTS.register("arrival_profile",

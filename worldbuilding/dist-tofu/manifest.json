@@ -1,0 +1,68 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_tofu_shop",
+  "size_x_y_z": [
+    19,
+    8,
+    14
+  ],
+  "placed_blocks": 382,
+  "distinct_states": 31,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      12,
+      1,
+      11
+    ],
+    "road": [
+      12,
+      0,
+      15
+    ],
+    "customer_aisle": [
+      13,
+      1,
+      8
+    ],
+    "mill": [
+      3,
+      1,
+      11
+    ],
+    "hitching": [
+      18,
+      0,
+      11
+    ],
+    "footprint_min": [
+      8,
+      0,
+      3
+    ],
+    "footprint_max": [
+      16,
+      0,
+      11
+    ]
+  },
+  "source_maps": {
+    "exterior": 1003,
+    "interior": 1007,
+    "door_xy": [
+      680,
+      360
+    ],
+    "return_xy": [
+      360,
+      920
+    ]
+  },
+  "sha256": {
+    "pingan_tofu_shop-datapack.zip": "90088c7288d854d87f6e53d53c713729bfa89b46804deaefec2bac26f23dfdae",
+    "pingan_tofu_shop.nbt": "15e3a69665c21c61309fedd4105148826db92c2468988e41f4288a74999d8cc0"
+  },
+  "block_entities": 1
+}

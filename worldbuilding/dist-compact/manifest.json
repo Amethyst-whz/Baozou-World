@@ -1,0 +1,68 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_general_store_compact",
+  "size_x_y_z": [
+    18,
+    13,
+    19
+  ],
+  "placed_blocks": 861,
+  "distinct_states": 33,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      9,
+      1,
+      14
+    ],
+    "road": [
+      9,
+      0,
+      18
+    ],
+    "sales_floor": [
+      9,
+      1,
+      9
+    ],
+    "west_counter": [
+      8,
+      1,
+      7
+    ],
+    "east_counter": [
+      10,
+      1,
+      7
+    ],
+    "footprint_min": [
+      3,
+      0,
+      3
+    ],
+    "footprint_max": [
+      15,
+      0,
+      15
+    ],
+    "west_display": [
+      1,
+      2,
+      14
+    ]
+  },
+  "source_maps": {
+    "exterior": 1008,
+    "interior": 1009,
+    "door_xy": [
+      520,
+      440
+    ]
+  },
+  "sha256": {
+    "pingan_general_store_compact-datapack.zip": "8fa8ea8a03640ed39a68be2e9c1b4d17c22dfeeb796758be06e016ea19bee039",
+    "pingan_general_store_compact.nbt": "ecab7855e8e8e13a08335d90eb2e1a1b8411cb264c1cb22bd58bcef142fb9b1c"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_player_home",
+  "size_x_y_z": [
+    15,
+    8,
+    13
+  ],
+  "placed_blocks": 389,
+  "distinct_states": 26,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      8,
+      1,
+      11
+    ],
+    "road": [
+      8,
+      0,
+      14
+    ],
+    "room_center": [
+      8,
+      1,
+      7
+    ],
+    "sleeping_area": [
+      5,
+      1,
+      5
+    ],
+    "footprint_min": [
+      3,
+      0,
+      3
+    ],
+    "footprint_max": [
+      13,
+      0,
+      11
+    ],
+    "front_stump": [
+      2,
+      0,
+      12
+    ]
+  },
+  "source_maps": {
+    "exterior": 1003,
+    "interior": 1004,
+    "door_xy": [
+      520,
+      1080
+    ],
+    "return_xy": [
+      360,
+      920
+    ]
+  },
+  "sha256": {
+    "pingan_player_home-datapack.zip": "11b476ac350fa742b2b449db8b94364f6dbe6100fde9cb0f06950f6ec99b7eb6",
+    "pingan_player_home.nbt": "1dff6012314182d0dc5b1a87484b48f8198fe7851297d0c0406054e2bea22731"
+  }
+}

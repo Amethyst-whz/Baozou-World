@@ -1,0 +1,62 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_granny_home_low_coop",
+  "size_x_y_z": [
+    18,
+    8,
+    20
+  ],
+  "placed_blocks": 473,
+  "distinct_states": 39,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      7,
+      1,
+      18
+    ],
+    "road": [
+      7,
+      0,
+      21
+    ],
+    "footprint_min": [
+      3,
+      0,
+      9
+    ],
+    "footprint_max": [
+      11,
+      0,
+      18
+    ],
+    "coop_door": [
+      14,
+      0,
+      6
+    ],
+    "pen_gate": [
+      15,
+      0,
+      12
+    ]
+  },
+  "source_maps": {
+    "exterior": 1003,
+    "interior": 1005,
+    "door_xy": [
+      200,
+      1240
+    ],
+    "return_xy": [
+      360,
+      920
+    ]
+  },
+  "sha256": {
+    "pingan_granny_home_low_coop-datapack.zip": "b7204449711b1267356528cd4f04bb533b02bc90f94ba26500718620d1bdca71",
+    "pingan_granny_home_low_coop.nbt": "c6f1b8dec943f9956bc688f017b83cdb9aa699ec14048628a3f31d179f3510db"
+  }
+}

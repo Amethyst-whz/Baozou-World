@@ -1,0 +1,30 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_granny_home",
+  "source_world": "PCL test / map",
+  "origin": [
+    32,
+    -60,
+    56
+  ],
+  "size": [
+    20,
+    8,
+    20
+  ],
+  "front": "south",
+  "road_anchor_local": [
+    7,
+    0,
+    21
+  ],
+  "entrance_anchor_local": [
+    7,
+    1,
+    18
+  ],
+  "block_count": 504,
+  "air_count": 2696,
+  "block_entity_count": 12,
+  "entity_items": [],
+  "sha256": "4d8b77a07d19ca6efd98a5a6de7d8b828df079e8cf5330ebeb04660e8274df92"
+}

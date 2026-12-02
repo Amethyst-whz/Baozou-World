@@ -1,0 +1,32 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_general_store",
+  "source_world": "PCL test / map",
+  "origin": [
+    64,
+    -60,
+    -32
+  ],
+  "size": [
+    18,
+    13,
+    19
+  ],
+  "front": "south",
+  "road_anchor_local": [
+    9,
+    0,
+    18
+  ],
+  "entrance_anchor_local": [
+    9,
+    1,
+    14
+  ],
+  "block_count": 896,
+  "air_count": 3550,
+  "block_entity_count": 30,
+  "entity_items": [
+    "baozou_world:equipment_1024"
+  ],
+  "sha256": "a5343b608baadecd1f5f1542730e7e7b85b8e7e8d45d1f469a2177fad1cafb27"
+}

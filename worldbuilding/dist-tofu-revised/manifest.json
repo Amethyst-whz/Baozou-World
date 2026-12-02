@@ -1,0 +1,70 @@
+{
+  "minecraft": "1.21.1",
+  "data_version": 3955,
+  "structure": "jianghu_builds:pingan_tofu_shop_revised",
+  "size_x_y_z": [
+    19,
+    9,
+    15
+  ],
+  "placed_blocks": 464,
+  "distinct_states": 37,
+  "front": "south",
+  "air_policy": "omitted positions preserve existing blocks",
+  "anchors_local_x_y_z": {
+    "entrance": [
+      12,
+      1,
+      11
+    ],
+    "road": [
+      12,
+      0,
+      15
+    ],
+    "customer_aisle": [
+      13,
+      1,
+      8
+    ],
+    "mill": [
+      3,
+      0,
+      11
+    ],
+    "hitching": [
+      18,
+      0,
+      11
+    ],
+    "footprint_min": [
+      8,
+      0,
+      3
+    ],
+    "footprint_max": [
+      16,
+      0,
+      11
+    ]
+  },
+  "source_maps": {
+    "exterior": 1003,
+    "interior": 1007,
+    "door_xy": [
+      680,
+      360
+    ],
+    "return_xy": [
+      360,
+      920
+    ]
+  },
+  "sha256": {
+    "pingan_tofu_shop_revised-datapack.zip": "ea3f6d307234b5a81b646d0e9ef56a8125fc1e6c7ab2efbc90782abc51d16f25",
+    "pingan_tofu_shop_revised.nbt": "a6bfb1d4bedc9ac557e71badfd87370d838ebe7c3ad7be880974e098528b5d4f"
+  },
+  "block_entities": 2,
+  "entities": 8,
+  "required_block": "baozou_world:stone_mill"
+}

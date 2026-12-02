@@ -1,0 +1,28 @@
+{
+  "origin": [
+    24,
+    -60,
+    0
+  ],
+  "size": [
+    20,
+    9,
+    16
+  ],
+  "entrance_anchor_local": [
+    10,
+    1,
+    12
+  ],
+  "road_anchor_local": [
+    10,
+    0,
+    16
+  ],
+  "structure": "jianghu_builds:accepted/pingan_tailor",
+  "front": "south",
+  "entities": 6,
+  "block_entity_count": 3,
+  "block_count": 687,
+  "sha256": "38e5c58a18aaa7b28ef2a02b8becd0f5820ec62be617fd98fef160740a4b9c86"
+}
