@@ -1,0 +1,56 @@
+{
+  "structure": "jianghu_builds:accepted/pingan_east_academy",
+  "source_world": "PCL test/map",
+  "capture": "offline from saved region",
+  "origin": [
+    6144,
+    -60,
+    -160
+  ],
+  "size": [
+    23,
+    11,
+    21
+  ],
+  "front": "south",
+  "entrance_anchor_local": [
+    11,
+    1,
+    18
+  ],
+  "road_anchor_local": [
+    11,
+    0,
+    20
+  ],
+  "blocks": 1676,
+  "block_entities": 2,
+  "block_entity_types": {
+    "minecraft:lectern": 1,
+    "minecraft:sign": 1
+  },
+  "entities": 0,
+  "required_blocks": [],
+  "air_policy": "sparse",
+  "changes_from_generated": [
+    {
+      "position": [
+        11,
+        1,
+        5
+      ],
+      "generated": "minecraft:dark_oak_planks",
+      "saved": "minecraft:lectern[facing=north,has_book=false,powered=false]"
+    },
+    {
+      "position": [
+        11,
+        2,
+        5
+      ],
+      "generated": "minecraft:lectern[facing=south,has_book=false,powered=false]",
+      "saved": null
+    }
+  ],
+  "sha256": "a5191a67ece6b8ee2b6fab9eb57f2cf62e216b4b79d1faadedcbb2f218641772"
+}

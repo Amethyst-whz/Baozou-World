@@ -46,6 +46,10 @@ public final class BaozouWorld {
     static final Supplier<StoneMillBlock> STONE_MILL = BLOCKS.register("stone_mill",
             () -> new StoneMillBlock(BlockBehaviour.Properties.of().strength(2.0F, 6.0F).noOcclusion()));
     private static final Supplier<?> STONE_MILL_ITEM = ITEMS.registerSimpleBlockItem("stone_mill", STONE_MILL);
+    static final Supplier<WardrobeBlock> WARDROBE = BLOCKS.register("wardrobe",
+            () -> new WardrobeBlock(BlockBehaviour.Properties.of().strength(2.5F).noOcclusion()));
+    private static final Supplier<?> WARDROBE_ITEM = ITEMS.register("wardrobe",
+            () -> new net.minecraft.world.item.DoubleHighBlockItem(WARDROBE.get(), new Item.Properties()));
     public static final Supplier<MenuType<ArrivalMenu>> ARRIVAL_MENU =
             MENUS.register("arrival_terminal", () -> IMenuTypeExtension.create(ArrivalMenu::new));
     public static final Supplier<AttachmentType<ArrivalProfile>> PROFILE = ATTACHMENTS.register("arrival_profile",

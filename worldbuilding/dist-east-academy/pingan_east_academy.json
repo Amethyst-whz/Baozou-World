@@ -1,0 +1,47 @@
+{
+  "structure": "pingan_east_academy",
+  "size": [
+    23,
+    11,
+    21
+  ],
+  "blocks": 1677,
+  "block_entities": 1,
+  "review_origin": [
+    6144,
+    -60,
+    -160
+  ],
+  "anchors": {
+    "hall_entrance": [
+      11,
+      1,
+      18
+    ],
+    "south_road": [
+      11,
+      0,
+      20
+    ]
+  },
+  "no_skylight_minima": {
+    "feet": [
+      8,
+      [
+        3,
+        1,
+        10
+      ]
+    ],
+    "eyes": [
+      9,
+      [
+        3,
+        2,
+        10
+      ]
+    ]
+  },
+  "structure_sha256": "8f0c9e112fb9c6cb482317df987cf927c2eec5bcc23729abb79066f609b2aec0",
+  "pack_sha256": "a4e419299c28098e8986e9509ad8fe97dd96a2a18abc240aa4806b2eb93568d0"
+}

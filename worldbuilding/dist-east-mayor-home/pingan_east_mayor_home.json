@@ -1,0 +1,47 @@
+{
+  "structure": "pingan_east_mayor_home",
+  "size": [
+    29,
+    10,
+    23
+  ],
+  "block_states": 1833,
+  "review_origin": [
+    6400,
+    -61,
+    -160
+  ],
+  "anchors": {
+    "road": [
+      14,
+      0,
+      22
+    ],
+    "courtyard_gate": [
+      14,
+      1,
+      21
+    ],
+    "hall": [
+      14,
+      2,
+      14
+    ]
+  },
+  "no_skylight_minima": {
+    "bedroom": {
+      "feet": 8,
+      "eyes": 9
+    },
+    "study": {
+      "feet": 8,
+      "eyes": 9
+    },
+    "hall": {
+      "feet": 9,
+      "eyes": 10
+    }
+  },
+  "structure_sha256": "9b8982ce5f453cedc79f144d1f98d6b505d2f1e0577ea82187cc60d65fe79182",
+  "pack_sha256": "1d7e9071b3d9a83aebf4c1addb21de5d27b2b8905084f1414bee5e3f4d4f8157"
+}

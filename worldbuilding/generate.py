@@ -76,10 +76,12 @@ def verify_structure(data, blocks, size, entities=(), block_entities=None):
         raise ValueError("Structure blocks did not round-trip")
 
 
-def write_pack(path, data, structure_id, title, extra_structures=None):
+def write_pack(path, data, structure_id, title, extra_structures=None, functions=None):
     metadata = {"pack": {"pack_format": PACK_FORMAT, "description": f"{title} | Java 1.21.1"}}
     nbt_entry = f"data/jianghu_builds/structure/{structure_id}.nbt"
     entries = {"pack.mcmeta": json.dumps(metadata).encode(), nbt_entry: data}
+    for name, lines in (functions or {}).items():
+        entries[f"data/jianghu_builds/function/{name}.mcfunction"] = ("\n".join(lines) + "\n").encode()
     for name, payload in (extra_structures or {}).items():
         entries[f"data/jianghu_builds/structure/{name}.nbt"] = payload
     with ZipFile(path, "w") as pack:
